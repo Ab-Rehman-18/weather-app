@@ -1,0 +1,57 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+  color: white; /* ✅ sab text white ho gaya */
+}
+
+.app {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.weather-box {
+  background: rgba(0, 0, 0, 0.6); /* background thoda dark taake white text dikhe */
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  width: 320px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.form input {
+  padding: 8px;
+  margin: 5px 0;
+  width: 80%;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  color: black; /* input text black rakha hai taake readable ho */
+}
+
+.form button {
+  padding: 8px 15px;
+  margin-top: 10px;
+  border: none;
+  background: #007bff;
+  color: white; /* button text white */
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.weather-info {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.info-box {
+  background: rgba(255, 255, 255, 0.2); /* thoda transparent white */
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+}
